@@ -1,5 +1,7 @@
 ## Brief Guide to Python Examples
 The [python_examples](https://github.com/Allen-Tildesley/examples/blob/master/python_examples/) subdirectory contains Python versions of some of the example programs.
+
+Here are some notes to assist in running the programs.
 Some details of tests carried out on the programs are also given.
 Do not expect to duplicate these results,
 they are simply a guide as to the kind of behaviour to expect.

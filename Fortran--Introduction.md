@@ -1,6 +1,9 @@
 ## Brief Guide
 The main [examples](https://github.com/Allen-Tildesley/examples/) directory
 contains the Fortran examples.
+The [README](https://github.com/Allen-Tildesley/examples/blob/master/README.md)
+contains some notes on the Fortran language, and on building the examples.
+
 Here are some notes to assist in running the programs.
 Some details of tests carried out on the programs are also given.
 Do not expect to duplicate these results,
