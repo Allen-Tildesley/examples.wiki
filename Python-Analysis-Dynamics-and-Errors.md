@@ -1,5 +1,5 @@
 ## Correlation function program
-The aim of the program `corfun` is to illustrate the direct method, and the FFT method,
+The aim of the program `corfun.py` is to illustrate the direct method, and the FFT method,
 for calculating time correlation functions.
 The program is self contained: it generates the time dependent data itself,
 using a generalized Langevin equation,

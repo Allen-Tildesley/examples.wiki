@@ -1,4 +1,11 @@
 ## DPD program
+For the `dpd.py` example, we recommend generating an initial configuration
+using the `initialize.py` program, with JSON input similar to the following
+```
+{"n":100,"density":3.0,"lattice":false,"velocities":true,"soft":true}
+```
+The above value of the density is typical when using this method to model water.
+
 For testing we compare with an approximate DPD equation of state for _P_.
 
 * RD Groot, PB Warren, _J Chem Phys,_ __107,__ 4423 (1997)
