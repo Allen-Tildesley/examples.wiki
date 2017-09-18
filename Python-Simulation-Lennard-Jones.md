@@ -104,7 +104,7 @@ However, this estimate is based on the assumption
 that the pair distribution function _g(R<sub>c</sub>)_=1.
 In fact, the choice _R<sub>c</sub>_=2.5 is a poor one in this regard,
 lying near a local minimum where _g(R<sub>c</sub>)_&asymp; 0.91
-(an illustration of _g(r)_ appears below in the __Pair distribution function__ section).
+(an illustration of _g(r)_ appears in the [[Python Analysis Structure|Python-Analysis-Structure]] page).
 Consequently the applied correction is slightly too large,
 and the resulting estimated pressure is systematically too low by &asymp; 0.03.
 This serves as a reminder to always make clear what the cutoff is,
