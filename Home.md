@@ -3,6 +3,7 @@ The content on these Wiki pages (listed in the sidebar) is the same as that
 in the Fortran [GUIDE](https://github.com/Allen-Tildesley/examples/blob/master/GUIDE.md) file
 and the Python [GUIDE](https://github.com/Allen-Tildesley/examples/blob/master/python_examples/GUIDE.md) file.
 
+## Examples
 This software was written in 2016/17
 by Michael P. Allen <m.p.allen@warwick.ac.uk>/<m.p.allen@bristol.ac.uk>
 and Dominic J. Tildesley <d.tildesley7@gmail.com> ("the authors"),
