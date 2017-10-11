@@ -82,7 +82,7 @@ this sharpening function, to see the extent of the correction; it is reasonably
 significant for the default parameter values.
 
 See below for more discussion of the mesh function, provided in `mesh_module`,
-and of the FFT routine which is illustrated in `fft3dwrap`.
+and [[elsewhere|Fortran-Analysis-Dynamics-and-Errors]] for the FFT routine which is illustrated in `fft3dwrap`.
 
 ## Mesh program
 The program `mesh` generates a random configuration of a small number of charges

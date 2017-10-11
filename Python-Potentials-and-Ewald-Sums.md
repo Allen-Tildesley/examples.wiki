@@ -86,7 +86,7 @@ this sharpening function, to see the extent of the correction; it is reasonably
 significant for the default parameter values.
 
 See below for more discussion of the mesh function, provided in `mesh_module.py`,
-and of the FFT routine which is illustrated in `fft3dwrap.py`.
+and [[elsewhere|Python-Analysis-Dynamics-and-Errors]] for the FFT routine which is illustrated in `fft3dwrap.py`.
 
 ## Mesh program
 The program `mesh.py` generates a random configuration of a small number of charges
