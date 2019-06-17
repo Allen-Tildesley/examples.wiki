@@ -13,7 +13,7 @@ it will be equal to the correct ground-state energy for the system which, in thi
 The updating scheme, and several of the default parameters,
 are taken from the following paper
 
-* I Kostin, B Faber, K Schulten, _Amer J Phys,_ __64,__ 633 (1996).
+* [I Kosztin, B Faber, K Schulten, _Amer J Phys,_ __64,__ 633 (1996)](https://doi.org/10.1119/1.18168).
 
 Reasonable results for the energy and the ground-state wavefunction,
 which is accumulated as a histogram of walker positions,
@@ -32,8 +32,8 @@ Larger values of _P_ give energies closer to the exact quantum mechanical canoni
 For this simple model,
 exact results can also be calculated for the finite values of _P_ used in the simulation
 
-* KS Schweizer, RM Stratt, D Chandler, PG Wolynes, _J Chem Phys,_ __75,__ 1347 (1981),
-* M Takahashi, M Imada, _J Phys Soc Japan,_ __53,__ 3765 (1984),
+* [KS Schweizer, RM Stratt, D Chandler, PG Wolynes, _J Chem Phys,_ __75,__ 1347 (1981)](https://doi.org/10.1063/1.442141),
+* [M Takahashi, M Imada, _J Phys Soc Japan,_ __53,__ 3765 (1984)](https://doi.org/10.1143/JPSJ.53.3765),
 
 and a routine to evaluate these is included in the example.
 No special techniques are used to accelerate the simulation;
@@ -78,7 +78,7 @@ after which all the output files `cnf##.out` may be renamed to `cnf##.inp`.
 
 For testing, we compare with a set of simulations of neon,
 
-* M Neumann, M Zoppi, _Phys Rev E,_ __65,__ 031203 (2002),
+* [M Neumann, M Zoppi, _Phys Rev E,_ __65,__ 031203 (2002)](https://doi.org/10.1103/PhysRevE.65.031203),
 
 which are mainly based on an empirical pair potential,
 but include selected results for Lennard-Jones for the case _P_=32.
@@ -116,7 +116,7 @@ _P_         | _R_        | _E_(spring) |  _KE_      |  _E_      |  _p_
 
 &dagger; For completeness the _P_=1 runs were performed using `mc_nvt_lj`.
 
-&Dagger; These results are taken from Table I of Neumann and Zoppi (2002),
+&Dagger; These results are taken from Table I of [Neumann and Zoppi (2002)](https://doi.org/10.1103/PhysRevE.65.031203),
 converted into LJ reduced units.
 
 A drawback of this state point is that the pressure is negative,

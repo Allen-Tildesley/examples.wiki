@@ -7,16 +7,16 @@ and hence closely related to the temperature.
 Equations of state for this model have been reported many times.
 Here we refer to some fairly recent, useful, sources of data and/or fitted equations
 
-* H Hansen-Goos, _J Chem Phys,_ __144,__ 164506 (2016)
-* MN Bannerman, L Lue, LV Woodcock, _J Chem Phys,_ __132,__ 084507 (2010)
-* J Kolafa, S Labik, A Malijevsky, _Phys Chem Chem Phys,_ __6,__ 2335 (2004)
+* [H Hansen-Goos, _J Chem Phys,_ __144,__ 164506 (2016)](https://doi.org/10.1063/1.4947534).
+* [MN Bannerman, L Lue, LV Woodcock, _J Chem Phys,_ __132,__ 084507 (2010)](https://doi.org/10.1063/1.3328823).
+* [J Kolafa, S Labik, A Malijevsky, _Phys Chem Chem Phys,_ __6,__ 2335 (2004)](https://doi.org/10.1039/B402792B).
 
-The paper of Kolafa et al (2004) is particularly careful to discuss corrections
+The paper of [Kolafa et al (2004)](https://doi.org/10.1039/B402792B) is particularly careful to discuss corrections
 due to different ensembles and system size. Here we just present the raw results
 for a small system, _N_=256; programs are run with default parameters.
 Starting fcc lattice configurations may be prepared using `initialize` in
 the usual way.
-The EOS is taken from the Hansen-Goos (2016) paper, and a program to evaluate it
+The EOS is taken from the [Hansen-Goos (2016)](https://doi.org/10.1063/1.4947534) paper, and a program to evaluate it
 may be found in `eos_hs.f90`.
 
 &rho; | _P_ (EOS) | _P_ `mc_nvt_hs`| _P_ `md_nve_hs` | &rho; `mc_npt_hs`
@@ -62,11 +62,11 @@ but allows us to explore up to &rho;=0.148
 which is sufficient for our purposes.
 Equations of state from MC simulations are presented in two papers
 
-* SC McGrother, DC Williamson, G Jackson, _J Chem Phys,_ __104,__ 6755 (1996)
-* PG Bolhuis, D Frenkel, _J Chem Phys,_ __106,__ 666 (1997)
+* [SC McGrother, DC Williamson, G Jackson, _J Chem Phys,_ __104,__ 6755 (1996)](https://doi.org/10.1063/1.471343).
+* [PG Bolhuis, D Frenkel, _J Chem Phys,_ __106,__ 666 (1997)](https://doi.org/10.1063/1.473404).
 
 In making comparisons, care must be taken with the units.
-McGrother et al (1996) quote
+[McGrother et al (1996)](https://doi.org/10.1063/1.471343) quote
 densities in the form of the packing fraction &eta;=&rho; _v_<sub>mol</sub>
 and pressures as _P_ _v_<sub>mol</sub>,
 where _v_<sub>mol</sub> is the molecular volume.
@@ -74,7 +74,7 @@ We translate selected values from their Table V
 (denoted (M) below)
 into our reduced units based on _D_=1 below;
 for _L/D_=5, _v_<sub>mol</sub>=4.4506.
-(Bolhuis and Frenkel (1997) define reduced densities relative to
+([Bolhuis and Frenkel (1997)](https://doi.org/10.1063/1.473404) define reduced densities relative to
 the density of closest packing of spherocylinders,
 while reporting pressures the same way as McGrother et al.
 We do not use the Bolhuis-Frenkel results below.)
@@ -108,5 +108,5 @@ Also the system size is about 25% that used by McGrother,
 which has a direct effect on the measured nematic order parameter.
 With these caveats in mind,
 which apply mainly to the middle three state points in the table,
-agreement between the two programs, and with the results of McGrother,
+agreement between the two programs, and with the results of [McGrother et al (1996)](https://doi.org/10.1063/1.471343),
 is reasonable.

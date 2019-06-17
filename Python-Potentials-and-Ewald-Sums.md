@@ -79,7 +79,7 @@ using the solution of Poisson's equation in Fourier space.
 In doing so, accuracy is improved by optimizing the so-called influence function G.
 In this example, we use a simple sharpening function discussed by
 
-* V Ballenegger, JJ Cerda, C Holm, _J Chem Theo Comp,_ __8,__ 936 (2012)
+* [V Ballenegger, JJ Cerda, C Holm, _J Chem Theo Comp,_ __8,__ 936 (2012)](https://doi.org/10.1021/ct2001792).
 
 but more sophisticated optimized functions are possible. It is easy to comment out
 this sharpening function, to see the extent of the correction; it is reasonably

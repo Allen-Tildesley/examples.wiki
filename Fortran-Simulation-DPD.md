@@ -9,12 +9,11 @@ The above value of the density is typical when using this method to model water.
 
 For testing we compare with an approximate DPD equation of state for _P_.
 
-* RD Groot, PB Warren, _J Chem Phys,_ __107,__ 4423 (1997)
-* TP Liyana-Arachchi, SN Jamadagni, D Eike, PH Koenig, JI Siepmann,
-_J Chem Phys,_ __142,__ 044902 (2015)
+* [RD Groot, PB Warren, _J Chem Phys,_ __107,__ 4423 (1997)](https://doi.org/10.1063/1.474784).
+* [TP Liyana-Arachchi, SN Jamadagni, D Eike, PH Koenig, JI Siepmann, _J Chem Phys,_ __142,__ 044902 (2015)](https://doi.org/10.1063/1.4905918).
 
-The paper of Liyana-Arachchi et al (2015) is an improvement of the original
-EOS of Groot and Warren (1997), which is more accurate and
+The paper of [Liyana-Arachchi et al (2015)](https://doi.org/10.1063/1.4905918) gives an improvement of the original
+EOS of [Groot and Warren (1997)](https://doi.org/10.1063/1.474784), which is more accurate and
 applicable over a wider range of state points.
 The function is included in the `dpd` program,
 and the expected value of _P_ (labelled EOS below)

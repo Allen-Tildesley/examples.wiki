@@ -9,8 +9,8 @@ we use our default liquid state point (&rho;,_T_)=(0.75,1.0) for testing,
 with _N_=256 atoms, _R_<sub>c</sub>=2.5&sigma;,
 and compare with the same equations of state due to Thol et al
 
-* M Thol, G Rutkai, R Span, J Vrabec and R Lustig, _Int J Thermophys,_ __36,__ 25 (2015)
-* M Thol, G Rutkai, A Koester, R Lustig, R Span, J Vrabec, _J Phys Chem Ref Data,_ __45,__ 023101 (2016)
+* [M Thol, G Rutkai, R Span, J Vrabec and R Lustig, _Int J Thermophys,_ __36,__ 25 (2015)](https://doi.org/10.1007/s10765-014-1764-4).
+* [M Thol, G Rutkai, A Koester, R Lustig, R Span, J Vrabec, _J Phys Chem Ref Data,_ __45,__ 023101 (2016)](https://doi.org/10.1063/1.4945000).
 
 We provide a Python version of the equation-of-state program `eos_lj.py` based on
 the formulae in those papers.
@@ -66,8 +66,8 @@ Results without error estimates are fixed (such as the temperature or density) o
 
 Source                       | &rho;     | _T_       | _E_ (cs)   | _P_ (cs)  | _C_ (cs)  | _E_ (f)    | _P_ (f)   | _C_ (f)
 ------                       | -----     | -----     | --------   | --------  | --------- | -------    | -------   | --------
-Thol et al (2015) (cs)       | 0.75      | 1.00      | -2.9286    | 0.9897    |  2.2787   |            |           |
-Thol et al (2016) (f)        | 0.75      | 1.00      |            |           |           | -3.7212    | 0.3996    | 2.2630
+[Thol et al (2015)](https://doi.org/10.1007/s10765-014-1764-4) (cs)       | 0.75      | 1.00      | -2.9286    | 0.9897    |  2.2787   |            |           |
+[Thol et al (2016)](https://doi.org/10.1063/1.4945000) (f)        | 0.75      | 1.00      |            |           |           | -3.7212    | 0.3996    | 2.2630
 `md_nve_lj.py`               | 0.75      | 1.0027(4) | -2.9278    | 0.988(3)  |  2.24(1)  | -3.7274    | 0.387(3)  |
 `md_nvt_lj.py`               | 0.75      | 1.00      | -2.937(3)  | 0.975(4)  |  2.1(1)   | -3.737(3)  | 0.374(4)  | 2.1(1)
 `md_npt_lj.py`&sect;         | 0.7509(5) | 1.00      | -2.942(5)  | 0.994(1)  |           | -3.743(6)  | 0.3908(6) |
@@ -102,7 +102,7 @@ as for the Fortran examples, and default parameters otherwise.
 
 Source                 | &rho;     | _T_   | _E_ (c)    | _P_ (c)  | _E_ (f)    | _P_ (f)  | _C_ (f)
 ------                 | -----     | ----- | -------    | -------  | -------    | -------  | --------
-Thol et al (2016) (f)  | 0.75      | 1.00  | -3.3197    | 0.7008   | -3.7212    | 0.3996   |  2.2630
+[Thol et al (2016)](https://doi.org/10.1063/1.4945000) (f)  | 0.75      | 1.00  | -3.3197    | 0.7008   | -3.7212    | 0.3996   |  2.2630
 `mc_nvt_lj.py`         | 0.75      | 1.00  | -3.3315(7) | 0.653(4) | -3.7331(7) | 0.352(4) |  2.274(9)
 `mc_nvt_lj_re`&sharp;  | 0.75      | 1.00  | -3.3314(4) | 0.652(2) | -3.7330(4) | 0.351(2) |  2.272(5)
 `mc_npt_lj.py`         | 0.7510(6) | 1.00  | -3.339(4)  | 0.69     | -3.741(5)  | 0.360(2) |
@@ -156,11 +156,11 @@ as for the Fortran example.
 
 Source  | &rho;<sub>L</sub> | &rho;<sub>G</sub> | _P_<sub>L</sub> | _P_<sub>G</sub> | _E_<sub>L</sub> (c) | _E_<sub>G</sub> (c)
 -------              | -------- | -------- | -------  | -------- | --------------  | --------------
-Trokhymchuk et al MC | 0.6542   | 0.0439   | 0.0336   | 0.0336   |                 |
-Trokhymchuk et al MD | 0.6507   | 0.0500   | 0.0380   | 0.0380   | -2.713 &Dagger; | 1.047 &Dagger;
+[Trokhymchuk et al](https://doi.org/10.1063/1.480192) MC | 0.6542   | 0.0439   | 0.0336   | 0.0336   |                 |
+[Trokhymchuk et al](https://doi.org/10.1063/1.480192) MD | 0.6507   | 0.0500   | 0.0380   | 0.0380   | -2.713 &Dagger; | 1.047 &Dagger;
 `mc_gibbs_lj.py`     | 0.653(1) | 0.050(1) | 0.028(1) | 0.038(1) | -2.729(5)       | 1.053(7)
 
-&Dagger; Indicates values for given &rho; and _T_ from the Thol et al (2016) EOS (f) with cutoff correction.
+&Dagger; Indicates values for given &rho; and _T_ from the [Thol et al (2016)](https://doi.org/10.1063/1.4945000) EOS (f) with cutoff correction.
 
 The small discrepancy between measured pressures in the two phases reflects the approximate nature
 of the delta correction for potential discontinuity, particularly in the liquid phase (see above).
@@ -210,7 +210,7 @@ standard output, with a process-rank-dependent name, and associate the output ch
 
 The `mc_nvt_lj_re.py` program conducts runs at several temperatures: four were used in testing.
 The default program values include _T_=1.0, which is reported above, and here is the complete set,
-with expected values from the Thol et al (2016) equation of state (f) corrected for cutoff.
+with expected values from the [Thol et al (2016)](https://doi.org/10.1063/1.4945000) equation of state (f) corrected for cutoff.
 As usual the program employed the cut (but not shifted) potential.
 All runs are for density &rho;=0.75, _N_=256, as usual;
 default parameters are used, except for the run lengths,
@@ -220,13 +220,13 @@ and the estimated pressure is negative.
 
 Source                 | _T_    | _E_ (c)    | _P_ (c)  | _E_ (f)    | _P_ (f)   | _C<sub>v</sub>_ (f)
 ------                 | -----  | -------    | -------  | -------    | -------   | --------
-Thol et al (2016) (f)  | 0.8772 | -3.6001    | 0.1942   | -4.0017    | -0.1070   |  2.3081
+[Thol et al (2016)](https://doi.org/10.1063/1.4945000) (f)  | 0.8772 | -3.6001    | 0.1942   | -4.0017    | -0.1070   |  2.3081
 `mc_nvt_lj_re`         | 0.8772 | -3.6130(6) | 0.141(3) | -4.0146(6) | -0.160(3) |  2.310(7)
-Thol et al (2016) (f)  | 1.0000 | -3.3197    | 0.7008   | -3.7212    |  0.3996   |  2.2630
+[Thol et al (2016)](https://doi.org/10.1063/1.4945000) (f)  | 1.0000 | -3.3197    | 0.7008   | -3.7212    |  0.3996   |  2.2630
 `mc_nvt_lj_re`         | 1.0000 | -3.3314(4) | 0.652(2) | -3.7330(4) |  0.351(2) |  2.272(5)
-Thol et al (2016) (f)  | 1.1400 | -3.0055    | 1.2571   | -3.4070    |  0.9559   |  2.2278
+[Thol et al (2016)](https://doi.org/10.1063/1.4945000) (f)  | 1.1400 | -3.0055    | 1.2571   | -3.4070    |  0.9559   |  2.2278
 `mc_nvt_lj_re`         | 1.1400 | -3.0155(4) | 1.211(2) | -3.4171(4) |  0.910(2) |  2.224(4)
-Thol et al (2016) (f)  | 1.2996 | -2.6523    | 1.8667   | -3.0539    |  1.5655   |  2.1989
+[Thol et al (2016)](https://doi.org/10.1063/1.4945000) (f)  | 1.2996 | -2.6523    | 1.8667   | -3.0539    |  1.5655   |  2.1989
 `mc_nvt_lj_re`         | 1.2996 | -2.6620(7) | 1.819(3) | -3.0636(7) |  1.518(3) |  2.206(6)
 
 The above (default) temperatures are chosen to give swap acceptance ratios all fairly close to 20% here
@@ -242,8 +242,8 @@ an algorithm for integrating the SLLOD equations of motion with constrained kine
 The program uses the short-ranged WCA Lennard-Jones potential,
 in order to compare results with the following papers:
 
-* G Pan, JF Ely, C McCabe, DJ Isbister, _J Chem Phys,_ __122,__ 094114 (2005)
-* KP Travis, DJ Searles, DJ Evans, _Mol Phys,_ __95,__ 195 (1998)
+* [G Pan, JF Ely, C McCabe, DJ Isbister, _J Chem Phys,_ __122,__ 094114 (2005)](https://doi.org/10.1063/1.1858861).
+* [KP Travis, DJ Searles, DJ Evans, _Mol Phys,_ __95,__ 195 (1998)](https://doi.org/10.1080/00268979809483151).
 
 Testing was performed at the state point used in those papers: &rho;=0.8442, _T_=0.722.
 A system size _N_=256 was used.
@@ -255,8 +255,8 @@ and the strain rate was varied as shown.
 In the table below, for each strain rate,
 the results in columns 2-4 come from `md_nvt_lj_le.py`.
 
-Strain rate | _E_       | _P_      | &eta;    | _E_       | _P_      | &eta;    
------       | -----     | -----    | -----    | -----     | -----    | -----  
+Strain rate | _E_       | _P_      | &eta;    | _E_       | _P_      | &eta;
+-----       | -----     | -----    | -----    | -----     | -----    | -----
 0.04        | 1.8040(2) | 6.389(1) | 2.31(3)  | 1.8035(5) | 6.387(3) | 2.4(1)
 0.16        | 1.8099(3) | 6.428(2) | 2.227(9) | 1.8087(4) | 6.421(3) | 2.19(2)
 0.64        | 1.8648(2) | 6.777(1) | 1.940(2) | 1.8645(4) | 6.775(3) | 1.933(6)

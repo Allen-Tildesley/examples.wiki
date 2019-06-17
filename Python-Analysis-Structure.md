@@ -93,7 +93,7 @@ The program was tested on a system of _N_=10000 atoms, interacting through
 the Lennard-Jones potential cut (but not shifted) at _R_<sub>c</sub>=2.5&sigma;,
 in a cubic box of side 30&sigma;, at a temperature _T_=0.90.
 For this system, &rho;<sub>G</sub> &asymp; 0.024, &rho;<sub>L</sub> &asymp; 0.713
-(see Trokhymchuk, op. cit.). A set of 100 configurations from this run, together
+(see [Trokhymchuk, op. cit.](https://doi.org/10.1063/1.480192)). A set of 100 configurations from this run, together
 with the output of the Fortran example, `grint.f90`, with default parameters,
 are provided in the file `grint_data.zip` in the [Data repository](https://github.com/Allen-Tildesley/data).
 The output of `grint.py` is very similar to that of `grint.f90`.

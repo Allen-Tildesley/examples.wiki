@@ -12,7 +12,7 @@ the latter giving an estimate for the full potential (f).
 Differences between the different models are discussed in various places,
 see e.g.
 
-* A Trokhymchuk, J Alejandre, _J Chem Phys,_ __111,__ 8510 (1999).
+* [A Trokhymchuk, J Alejandre, _J Chem Phys,_ __111,__ 8510 (1999)](https://doi.org/10.1063/1.480192).
 
 Using their table V as a guide, we take the critical point to be roughly located at:
 
@@ -49,15 +49,14 @@ lies in the liquid region of the phase diagram for all these variants of the mod
 
 Approximate equations of state for the full LJ potential have been presented by
 
-* JK Johnson, JA Zollweg, KE Gubbins, _Mol Phys_, __78,__ 591 (1993)
-* J Kolafa and I Nezbeda, _Fluid Phase Equil,_ __100,__ 1 (1994)
-* M Mecke, A Muller, J Winkelmann, J Vrabec, J Fischer, R Span, W Wagner,
-_Int J Thermophys,_ __17,__ 391 (1996) and __19,__ 1493(E) (1998)
+* [JK Johnson, JA Zollweg, KE Gubbins, _Mol Phys_, __78,__ 591 (1993)](https://doi.org/10.1080/00268979300100411).
+* [J Kolafa and I Nezbeda, _Fluid Phase Equil,_ __100,__ 1 (1994)](https://doi.org/10.1016/0378-3812(94)80001-4).
+* [M Mecke, A Muller, J Winkelmann, J Vrabec, J Fischer, R Span, W Wagner, _Int J Thermophys,_ __17,__ 391 (1996)](https://doi.org/10.1007/BF01443399) and [__19,__ 1493(E) (1998)](https://doi.org/10.1023/A:1021995905315).
 
 For testing our programs we used the more recent fitted equations of state presented by
 
-* M Thol, G Rutkai, R Span, J Vrabec and R Lustig, _Int J Thermophys,_ __36,__ 25 (2015)
-* M Thol, G Rutkai, A Koester, R Lustig, R Span, J Vrabec, _J Phys Chem Ref Data,_ __45,__ 023101 (2016)
+* [M Thol, G Rutkai, R Span, J Vrabec and R Lustig, _Int J Thermophys,_ __36,__ 25 (2015)](https://doi.org/10.1007/s10765-014-1764-4).
+* [M Thol, G Rutkai, A Koester, R Lustig, R Span, J Vrabec, _J Phys Chem Ref Data,_ __45,__ 023101 (2016)](https://doi.org/10.1063/1.4945000).
 
 for both the cut-and-shifted potential (denoted cs below), at _R_<sub>c</sub>=2.5&sigma;,
 and the full potential (denoted f).
@@ -103,8 +102,8 @@ Results without error estimates are fixed (such as the temperature or density) o
 
 Source                 | &rho;     | _T_       | _E_ (cs)   | _P_ (cs) | _C_ (cs)  | _E_ (f)    | _P_ (f)  | _C_ (f)
 ------                 | -----     | -----     | --------   | -------- | --------- | -------    | -------  | --------
-Thol et al (2015) (cs) | 0.75      | 1.00      | -2.9286    | 0.9897   |  2.2787   |            |          |
-Thol et al (2016) (f)  | 0.75      | 1.00      |            |          |           | -3.7212    | 0.3996   | 2.2630
+[Thol et al (2015)](https://doi.org/10.1007/s10765-014-1764-4) (cs) | 0.75      | 1.00      | -2.9286    | 0.9897   |  2.2787   |            |          |
+[Thol et al (2016)](https://doi.org/10.1063/1.4945000) (f)  | 0.75      | 1.00      |            |          |           | -3.7212    | 0.3996   | 2.2630
 `md_nvt_lj`            | 0.75      | 1.00      | -2.940(4)  | 0.965(6) |  2.27(12) | -3.740(4)  | 0.363(6) | 2.27(12)
 `md_npt_lj`&sect;      | 0.7514(6) | 1.00      | -2.947(6)  | 0.995(1) |           | -3.748(7)  | 0.391(1) |
 `md_nve_lj`            | 0.75      | 1.0022(3) | -2.9289    | 0.987(2) |  2.24(1)  | -3.7284    | 0.386(2) |
@@ -132,7 +131,7 @@ because a larger cutoff (by default _R<sub>c</sub>_=4.0&sigma;) is used to illus
 The program was tested with _N_=400 (box length 8.1).
 The usual state point is simulated: &rho;=0.75 throughout.
 No fitted EOS for the cs potential for this cutoff is available; obviously the estimates for the full potential
-should be comparable with the values given above from Thol et al (2016).
+should be comparable with the values given above from [Thol et al (2016)](https://doi.org/10.1063/1.4945000).
 Smallest timestep &delta;t (called `dt1` in the program)
 and multiple-timestep-multipliers (the `n_mts` array) are given in column 2.
 In all cases the run length was equal to 10 blocks of 20000 steps of length 0.005.
@@ -168,7 +167,7 @@ Our MC programs use the cut (but not shifted) potential
 In this case, the value of _C<sub>v</sub>_ (reported as _C_ below)
 should be equal to the value for the full potential,
 since the energy LRC is independent of temperature.
-The Thol et al (2016) EOS for the full potential
+The [Thol et al (2016)](https://doi.org/10.1063/1.4945000) EOS for the full potential
 is used to predict results for the cut (but not shifted) potential (denoted c),
 at _R_<sub>c</sub>=2.5&sigma;, using the same LRC and delta corrections as in the MC codes.
 Once again, all values in the table include the ideal gas contribution.
@@ -176,7 +175,7 @@ Except where indicated, tests are performed for _N_=256.
 
 Source                       | &rho;     | _T_   | _E_ (c)    | _P_ (c)  | _E_ (f)    | _P_ (f)  | _C_ (f)
 ------                       | -----     | ----- | -------    | -------  | -------    | -------  | --------
-Thol et al (2016) (f)        | 0.75      | 1.00  | -3.3197    | 0.7008   | -3.7212    | 0.3996   |  2.2630
+[Thol et al (2016)](https://doi.org/10.1063/1.4945000) (f)        | 0.75      | 1.00  | -3.3197    | 0.7008   | -3.7212    | 0.3996   |  2.2630
 `mc_nvt_lj`                  | 0.75      | 1.00  | -3.332(1)  | 0.651(3) | -3.734(1)  | 0.350(3) |  2.28(1)
 `mc_nvt_lj_re`&sharp;        | 0.75      | 1.00  | -3.332(1)  | 0.648(2) | -3.734(1)  | 0.347(2) |  2.258(4)
 `mc_nvt_lj_ll`&Dagger;       | 0.75      | 1.00  | -3.3230(3) | 0.669(1) | -3.7246(3) | 0.367(1) |  2.27(1)
@@ -191,11 +190,11 @@ which corresponds to 4&times;4&times;4 cells.
 
 &sect; The constant pressure simulations were run at _P_=0.69, the program default.
 The measured _C<sub>p</sub>_ (full) values were 5.28(7) for `mc_npt_lj` and 5.04(16) for `mc_npt_lj_ll`,
-compared with Thol et al (2016) EOS giving 5.22.
+compared with [Thol et al (2016)](https://doi.org/10.1063/1.4945000) EOS giving 5.22.
 The `mc_npt_lj_ll` program was run with non-default value `db_max`=0.015 to give a volume acceptance ratio around 9%.
 
 &para; The grand canonical programs were run at activity _z_=0.0795, the program default value.
-The Thol et al (2016) LRC-corrected value to give &rho;=0.75 would be _z_=0.080627.
+The [Thol et al (2016)](https://doi.org/10.1063/1.4945000) LRC-corrected value to give &rho;=0.75 would be _z_=0.080627.
 For `mc_zvt_lj` the box length was _L_=7&sigma;; for `mc_zvt_lj_ll` _L_=10.5&sigma;.
 Acceptance rate of creation/destruction moves is quite small, at about 0.3%.
 For other state points see below.
@@ -228,20 +227,20 @@ have been applied.
 
 In principle, there should be a delta correction for the configurational temperature.
 Long-range corrections to _T_<sub>c</sub> are discussed by
-A Baranyai _J Chem Phys,_ __112,__ 3964 (2000) and by
-A Lervik, O Wilhelmsen, TT Trinh, HR Nagel, _J Chem Phys,_ __143,__ 114106 (2015).
+[A Baranyai _J Chem Phys,_ __112,__ 3964 (2000)](https://doi.org/10.1063/1.480995) and by
+[A Lervik, O Wilhelmsen, TT Trinh, HR Nagel, _J Chem Phys,_ __143,__ 114106 (2015)](https://doi.org/10.1063/1.4930540).
 
 Tests for the grand canonical MC program were initially conducted at a slightly lower density,
 very close to the liquid-vapour coexistence line (see Gibbs simulations below).
 A box length of 7&sigma; was used, and creation/destruction acceptance ratios were around 1.5%.
-Comparison was made with the Thol et al (2016) equation of state, with corrections for the cutoff.
+Comparison was made with the [Thol et al (2016)](https://doi.org/10.1063/1.4945000) equation of state, with corrections for the cutoff.
 The corresponding density is lower than the liquid coexistence density for the full potential,
 so there is no guarantee that the EOS will be accurate
 (it is only fitted in the single-phase regions of the full potential).
 
 Source                |  z     | &rho;     | _T_  | _E_ (c)   | _P_ (c)    | _E_ (f)   | _P_ (f)
 -------               | ----   | -----     | ---- | --------- | -------    | -------   | -------
-Thol et al (2016) (c) | 0.032  | 0.65325   | 1.0  | -2.7212   | 0.0457     | -3.0710   | -0.1828
+[Thol et al (2016)](https://doi.org/10.1063/1.4945000) (c) | 0.032  | 0.65325   | 1.0  | -2.7212   | 0.0457     | -3.0710   | -0.1828
 `mc_zvt_lj`           | 0.032  | 0.6532(5) | 1.0  | -2.728(3) | 0.0325(25) | -3.078(4) | -0.196(2)
 
 ### Gibbs Monte Carlo program
@@ -269,11 +268,11 @@ The production run corresponded to default parameters in the program.
 
 Source  | &rho;<sub>L</sub> | &rho;<sub>G</sub> | _P_<sub>L</sub> | _P_<sub>G</sub> | _E_<sub>L</sub> (c) | _E_<sub>G</sub> (c)
 -------              | -------- | -------- | -------  | -------- | --------------  | --------------
-Trokhymchuk et al MC | 0.6542   | 0.0439   | 0.0336   | 0.0336   |                 |
-Trokhymchuk et al MD | 0.6507   | 0.0500   | 0.0380   | 0.0380   | -2.713 &Dagger; | 1.047 &Dagger;
+[Trokhymchuk et al](https://doi.org/10.1063/1.480192) MC | 0.6542   | 0.0439   | 0.0336   | 0.0336   |                 |
+[Trokhymchuk et al](https://doi.org/10.1063/1.480192) MD | 0.6507   | 0.0500   | 0.0380   | 0.0380   | -2.713 &Dagger; | 1.047 &Dagger;
 `mc_gibbs_lj`        | 0.653(1) | 0.050(1) | 0.031(2) | 0.038(1) | -2.731(5)       | 1.049(9)
 
-&Dagger; Indicates values for given &rho; and _T_ from the Thol et al (2016) EOS (f) with cutoff correction.
+&Dagger; Indicates values for given &rho; and _T_ from the [Thol et al (2016)](https://doi.org/10.1063/1.4945000) EOS (f) with cutoff correction.
 
 The small discrepancy between measured pressures in the two phases reflects the approximate nature
 of the delta correction for potential discontinuity, particularly in the liquid phase (see above).
@@ -307,7 +306,7 @@ standard output, with a process-rank-dependent name, and associate the `output_u
 
 The `mc_nvt_lj_re` program conducts runs at several temperatures: four were used in testing.
 The default program values include _T_=1.0, which is reported above, and here is the complete set,
-with expected values from the Thol et al (2016) equation of state (f) corrected for cutoff.
+with expected values from the [Thol et al (2016)](https://doi.org/10.1063/1.4945000) equation of state (f) corrected for cutoff.
 As usual the program employed the cut (but not shifted) potential.
 All runs are for density &rho;=0.75, _N_=256, as usual.
 At the lowest temperature, the full-potential system would lie in the coexistence region,
@@ -315,13 +314,13 @@ and the estimated pressure is negative.
 
 Source                 | _T_    | _E_ (c)   | _P_ (c)  | _E_ (f)   | _P_ (f)   | _C<sub>v</sub>_ (f)
 ------                 | -----  | -------   | -------  | -------   | -------   | --------
-Thol et al (2016) (f)  | 0.8772 | -3.6001   | 0.1942   | -4.0017   | -0.1070   |  2.3081
+[Thol et al (2016)](https://doi.org/10.1063/1.4945000) (f)  | 0.8772 | -3.6001   | 0.1942   | -4.0017   | -0.1070   |  2.3081
 `mc_nvt_lj_re`         | 0.8772 | -3.613(1) | 0.140(2) | -4.014(1) | -0.161(2) |  2.31(1)
-Thol et al (2016) (f)  | 1.0000 | -3.3197   | 0.7008   | -3.7212   |  0.3996   |  2.2630
+[Thol et al (2016)](https://doi.org/10.1063/1.4945000) (f)  | 1.0000 | -3.3197   | 0.7008   | -3.7212   |  0.3996   |  2.2630
 `mc_nvt_lj_re`         | 1.0000 | -3.332(1) | 0.648(2) | -3.734(1) |  0.347(2) |  2.258(4)
-Thol et al (2016) (f)  | 1.1400 | -3.0055   | 1.2571   | -3.4070   |  0.9559   |  2.2278
+[Thol et al (2016)](https://doi.org/10.1063/1.4945000) (f)  | 1.1400 | -3.0055   | 1.2571   | -3.4070   |  0.9559   |  2.2278
 `mc_nvt_lj_re`         | 1.1400 | -3.016(1) | 1.212(2) | -3.417(1) |  0.911(2) |  2.233(4)
-Thol et al (2016) (f)  | 1.2996 | -2.6523   | 1.8667   | -3.0539   |  1.5655   |  2.1989
+[Thol et al (2016)](https://doi.org/10.1063/1.4945000) (f)  | 1.2996 | -2.6523   | 1.8667   | -3.0539   |  1.5655   |  2.1989
 `mc_nvt_lj_re`         | 1.2996 | -2.662(1) | 1.820(3) | -3.063(1) |  1.519(3) |  2.214(5)
 
 The above (default) temperatures are chosen to give swap acceptance ratios all fairly close to 20% here
@@ -338,8 +337,8 @@ and an adapted link-cell method required to handle the modified boundaries.
 These programs both use the short-ranged WCA Lennard-Jones potential,
 in order to compare results with the following papers:
 
-* G Pan, JF Ely, C McCabe, DJ Isbister, _J Chem Phys,_ __122,__ 094114 (2005)
-* KP Travis, DJ Searles, DJ Evans, _Mol Phys,_ __95,__ 195 (1998)
+* [G Pan, JF Ely, C McCabe, DJ Isbister, _J Chem Phys,_ __122,__ 094114 (2005)](https://doi.org/10.1063/1.1858861).
+* [KP Travis, DJ Searles, DJ Evans, _Mol Phys,_ __95,__ 195 (1998)](https://doi.org/10.1080/00268979809483151).
 
 Testing was performed at the state point used in those papers: &rho;=0.8442, _T_=0.722.
 A system size _N_=256 was used

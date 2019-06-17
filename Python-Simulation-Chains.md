@@ -6,7 +6,7 @@ both bonded and non-bonded interactions,
 the former being used to select atom positions,
 and the latter appearing in Rosenbluth weights,
 which govern the acceptance/rejection of moves.
-For comparison with the paper of Calvo, Doye and Wales, _J Chem Phys,_ __116,__ 2642 (2002),
+For comparison with the paper of [Calvo, Doye and Wales, _J Chem Phys,_ __116,__ 2642 (2002)](https://doi.org/10.1063/1.1435572),
 test runs were carried out using _N_=13 atoms, a bond length of 1.122462&sigma;
 (prepared using `initialize.py` with `"molecules":"chain"` to give random non-overlapping atom positions)
 and a rather low spring potential _k_<sub>spring</sub>=20.
@@ -106,9 +106,9 @@ Reasonably long chains, _N_=128, have been studied by this method,
 and exact results are available for very short chains;
 see, for example,
 
-* MP Taylor,  _J Chem Phys,_ __118,__ 883 (2003),
-* JE Magee, L Lue, RA Curtis, _Phys Rev E,_ __78,__ 031803 (2008),
-* MP Taylor, W Paul, K Binder, _J Chem Phys,_ __131,__ 114907 (2009),
+* [MP Taylor,  _J Chem Phys,_ __118,__ 883 (2003)](https://doi.org/10.1063/1.1523914),
+* [JE Magee, L Lue, RA Curtis, _Phys Rev E,_ __78,__ 031803 (2008)](https://doi.org/10.1103/PhysRevE.78.031803),
+* [MP Taylor, W Paul, K Binder, _J Chem Phys,_ __131,__ 114907 (2009)](https://doi.org/10.1063/1.3227751),
 
 who provide references to other simulation work.
 
@@ -129,7 +129,7 @@ and report the results from the two runs with the highest and lowest values of _
 which bracket all the other results in the set,
 as a rough indication of the errors.
 We compare with the exact values calculated from the density of states
-of Taylor (2003), normalized in the same way to make _S_(0)=0.
+of [Taylor (2003)](https://doi.org/10.1063/1.1523914), normalized in the same way to make _S_(0)=0.
 
 _E_    | _S(E)_ (exact) | _S(E)_ (WL) | _S(E)_ (WL)
 ------ | ------         | ------      | ------
@@ -153,7 +153,7 @@ below 0.25.
 The results may be compared with values reconstructed using the
 `wl_hist` program from the simulation histograms.
 Below we show the heat capacity per atom from the above two WL runs (red),
-from the exact density of states of Taylor (black),
+from the exact density of states of [Taylor (2003)](https://doi.org/10.1063/1.1523914) (black),
 and from the canonical ensemble calculations (blue error bars).
 
 ![Wang-Landau test results](https://github.com/Allen-Tildesley/examples/blob/master/python_examples/wl.png)
