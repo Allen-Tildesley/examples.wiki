@@ -79,7 +79,7 @@ using the solution of Poisson's equation in Fourier space.
 In doing so, accuracy is improved by optimizing the so-called influence function G.
 In this example, we use a simple sharpening function discussed by
 
-* [V Ballenegger, JJ Cerda, C Holm, _J Chem Theo Comp,_ __8,__ 936 (2012)](https://doi.org/10.1021/ct2001792).
+* [V Ballenegger, JJ Cerda, C Holm, _J Chem Theo Comp,_ __8,__ 936 (2012)](https://doi.org/10.1021/ct2001792),
 
 but more sophisticated optimized functions are possible. It is easy to comment out
 this sharpening function, to see the extent of the correction; it is reasonably
@@ -93,7 +93,7 @@ The program `mesh.py` generates a random configuration of a small number of char
 and illustrates the way this may be assigned to a regular cubic mesh using the
 triangular-shaped cloud distribution described in
 
-* RW Hockney, JW Eastwood, _Computer simulation using particles_ (Adam Hilger, Bristol, 1988)
+* RW Hockney, JW Eastwood, _Computer simulation using particles_ (Adam Hilger, Bristol, 1988).
 
 The function generating the charge density is provided in `mesh_module.py`. The mesh dimension
 is, by default, kept small enough to print out the whole array for inspection afterwards.

@@ -49,14 +49,14 @@ lies in the liquid region of the phase diagram for all these variants of the mod
 
 Approximate equations of state for the full LJ potential have been presented by
 
-* [JK Johnson, JA Zollweg, KE Gubbins, _Mol Phys_, __78,__ 591 (1993)](https://doi.org/10.1080/00268979300100411).
-* [J Kolafa and I Nezbeda, _Fluid Phase Equil,_ __100,__ 1 (1994)](https://doi.org/10.1016/0378-3812(94)80001-4).
+* [JK Johnson, JA Zollweg, KE Gubbins, _Mol Phys_, __78,__ 591 (1993)](https://doi.org/10.1080/00268979300100411),
+* [J Kolafa and I Nezbeda, _Fluid Phase Equil,_ __100,__ 1 (1994)](https://doi.org/10.1016/0378-3812(94)80001-4),
 * [M Mecke, A Muller, J Winkelmann, J Vrabec, J Fischer, R Span, W Wagner, _Int J Thermophys,_ __17,__ 391 (1996)](https://doi.org/10.1007/BF01443399) and [__19,__ 1493(E) (1998)](https://doi.org/10.1023/A:1021995905315).
 
 For testing our programs we used the more recent fitted equations of state presented by
 
-* [M Thol, G Rutkai, R Span, J Vrabec and R Lustig, _Int J Thermophys,_ __36,__ 25 (2015)](https://doi.org/10.1007/s10765-014-1764-4).
-* [M Thol, G Rutkai, A Koester, R Lustig, R Span, J Vrabec, _J Phys Chem Ref Data,_ __45,__ 023101 (2016)](https://doi.org/10.1063/1.4945000).
+* [M Thol, G Rutkai, R Span, J Vrabec and R Lustig, _Int J Thermophys,_ __36,__ 25 (2015)](https://doi.org/10.1007/s10765-014-1764-4),
+* [M Thol, G Rutkai, A Koester, R Lustig, R Span, J Vrabec, _J Phys Chem Ref Data,_ __45,__ 023101 (2016)](https://doi.org/10.1063/1.4945000),
 
 for both the cut-and-shifted potential (denoted cs below), at _R_<sub>c</sub>=2.5&sigma;,
 and the full potential (denoted f).
@@ -337,7 +337,7 @@ and an adapted link-cell method required to handle the modified boundaries.
 These programs both use the short-ranged WCA Lennard-Jones potential,
 in order to compare results with the following papers:
 
-* [G Pan, JF Ely, C McCabe, DJ Isbister, _J Chem Phys,_ __122,__ 094114 (2005)](https://doi.org/10.1063/1.1858861).
+* [G Pan, JF Ely, C McCabe, DJ Isbister, _J Chem Phys,_ __122,__ 094114 (2005)](https://doi.org/10.1063/1.1858861),
 * [KP Travis, DJ Searles, DJ Evans, _Mol Phys,_ __95,__ 195 (1998)](https://doi.org/10.1080/00268979809483151).
 
 Testing was performed at the state point used in those papers: &rho;=0.8442, _T_=0.722.

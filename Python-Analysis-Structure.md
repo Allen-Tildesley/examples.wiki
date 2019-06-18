@@ -38,7 +38,7 @@ Only `n//2` shifts are needed to cover every distinct `ij` pair.
 There is a slight subtlety on the last shift, if `n` is even:
 both `ij` and `ji` pairs appear,
 and so the usual incrementing factor 2 is replaced by a factor 1.
-The idea dates back to S Brode and R Ahlrichs, _Comput Phys Commun,_ __42,__ 51 (1986).
+The idea dates back to [S Brode and R Ahlrichs, _Comput Phys Commun,_ __42,__ 51 (1986)](https://doi.org/10.1016/0010-4655(86)90230-4).
 The actual histogramming is conveniently performed
 by the built-in NumPy `histogram` routine.
 
@@ -93,7 +93,7 @@ The program was tested on a system of _N_=10000 atoms, interacting through
 the Lennard-Jones potential cut (but not shifted) at _R_<sub>c</sub>=2.5&sigma;,
 in a cubic box of side 30&sigma;, at a temperature _T_=0.90.
 For this system, &rho;<sub>G</sub> &asymp; 0.024, &rho;<sub>L</sub> &asymp; 0.713
-(see [Trokhymchuk, op. cit.](https://doi.org/10.1063/1.480192)). A set of 100 configurations from this run, together
+(see [A Trokhymchuk, J Alejandre, _J Chem Phys,_ __111,__ 8510 (1999)](https://doi.org/10.1063/1.480192)). A set of 100 configurations from this run, together
 with the output of the Fortran example, `grint.f90`, with default parameters,
 are provided in the file `grint_data.zip` in the [Data repository](https://github.com/Allen-Tildesley/data).
 The output of `grint.py` is very similar to that of `grint.f90`.

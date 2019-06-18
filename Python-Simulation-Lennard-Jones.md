@@ -9,7 +9,7 @@ we use our default liquid state point (&rho;,_T_)=(0.75,1.0) for testing,
 with _N_=256 atoms, _R_<sub>c</sub>=2.5&sigma;,
 and compare with the same equations of state due to Thol et al
 
-* [M Thol, G Rutkai, R Span, J Vrabec and R Lustig, _Int J Thermophys,_ __36,__ 25 (2015)](https://doi.org/10.1007/s10765-014-1764-4).
+* [M Thol, G Rutkai, R Span, J Vrabec and R Lustig, _Int J Thermophys,_ __36,__ 25 (2015)](https://doi.org/10.1007/s10765-014-1764-4),
 * [M Thol, G Rutkai, A Koester, R Lustig, R Span, J Vrabec, _J Phys Chem Ref Data,_ __45,__ 023101 (2016)](https://doi.org/10.1063/1.4945000).
 
 We provide a Python version of the equation-of-state program `eos_lj.py` based on
@@ -242,7 +242,7 @@ an algorithm for integrating the SLLOD equations of motion with constrained kine
 The program uses the short-ranged WCA Lennard-Jones potential,
 in order to compare results with the following papers:
 
-* [G Pan, JF Ely, C McCabe, DJ Isbister, _J Chem Phys,_ __122,__ 094114 (2005)](https://doi.org/10.1063/1.1858861).
+* [G Pan, JF Ely, C McCabe, DJ Isbister, _J Chem Phys,_ __122,__ 094114 (2005)](https://doi.org/10.1063/1.1858861),
 * [KP Travis, DJ Searles, DJ Evans, _Mol Phys,_ __95,__ 195 (1998)](https://doi.org/10.1080/00268979809483151).
 
 Testing was performed at the state point used in those papers: &rho;=0.8442, _T_=0.722.

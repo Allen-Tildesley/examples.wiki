@@ -7,8 +7,8 @@ and hence closely related to the temperature.
 Equations of state for this model have been reported many times.
 Here we refer to some fairly recent, useful, sources of data and/or fitted equations
 
-* [H Hansen-Goos, _J Chem Phys,_ __144,__ 164506 (2016)](https://doi.org/10.1063/1.4947534).
-* [MN Bannerman, L Lue, LV Woodcock, _J Chem Phys,_ __132,__ 084507 (2010)](https://doi.org/10.1063/1.3328823).
+* [H Hansen-Goos, _J Chem Phys,_ __144,__ 164506 (2016)](https://doi.org/10.1063/1.4947534),
+* [MN Bannerman, L Lue, LV Woodcock, _J Chem Phys,_ __132,__ 084507 (2010)](https://doi.org/10.1063/1.3328823),
 * [J Kolafa, S Labik, A Malijevsky, _Phys Chem Chem Phys,_ __6,__ 2335 (2004)](https://doi.org/10.1039/B402792B).
 
 The paper of [Kolafa et al (2004)](https://doi.org/10.1039/B402792B) is particularly careful to discuss corrections
@@ -46,10 +46,11 @@ Configurations may be prepared as described in the [[Fortran example|Fortran-Sim
 Test runs were performed using 10 blocks of 10000 steps (as for the Fortran examples);
 the program default is 10&times;1000.
 For _L_=5, _N_=256 (a very small system, not recommended for serious work)
-we compare with the results of [McGrother et al (1996)](https://doi.org/10.1063/1.471343).
-See the [[Fortran example|Fortran-Simulation-Hard-Particles]] for comments about units, and other literature values.
+we compare with the results of
 
 * [SC McGrother, DC Williamson, G Jackson, _J Chem Phys,_ __104,__ 6755 (1996)](https://doi.org/10.1063/1.471343).
+
+See the [[Fortran example|Fortran-Simulation-Hard-Particles]] for comments about units, and other literature values.
 
 _P_ _v_<sub>mol</sub> | &rho; _v_<sub>mol</sub> | _P_ | &rho; | _S_ | &rho; | _S_ | _P_ | _S_
 ----- | ----- | ----- | ----- | ----- | -----       | -----       | -----       | -----
