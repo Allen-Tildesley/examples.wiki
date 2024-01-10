@@ -65,7 +65,7 @@ file `pair_distribution_data.zip` in the [Data repository](https://github.com/Al
 Using the default resolution of 0.02&sigma;,
 identical results were obtained as for the Fortran example.
 
-![g(r) test results](https://github.com/Allen-Tildesley/examples/blob/master/python_examples/gr.png)
+![g(r) test results](https://github.com/Allen-Tildesley/examples/blob/master/python_examples/pair_distribution.png)
 
 ## Interface pair correlation function
 The program `grint.py` reads in a set of configurations and calculates

@@ -256,7 +256,7 @@ and so one should not place blind trust in the separate box averages reported by
 but refer to histograms of density, energy etc.,
 illustrative examples of which appear here.
 
-![mc_gibbs_lj histograms](https://github.com/Allen-Tildesley/examples/blob/master/mc_gibbs_lj_his.png)
+![mc_gibbs_lj histograms](https://github.com/Allen-Tildesley/examples/blob/master/mc_gibbs_lj.png)
 
 At _T_=1.0, however, these exchanges of box identity
 are expected to be infrequent, were not observed in the test runs,

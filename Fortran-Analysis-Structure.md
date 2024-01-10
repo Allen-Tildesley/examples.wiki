@@ -41,7 +41,7 @@ file `pair_distribution_data.zip` in the [Data repository](https://github.com/Al
 Using the default resolution of 0.02&sigma;,
 the results shown below were obtained for _g(r)_.
 
-![g(r) test results](https://github.com/Allen-Tildesley/examples/blob/master/gr.png)
+![g(r) test results](https://github.com/Allen-Tildesley/examples/blob/master/pair_distribution.png)
 
 ## Interface pair correlation function
 The program `grint.f90` reads in a set of configurations and calculates

@@ -153,11 +153,11 @@ for temperatures below 0.25,
 and 10&times;100000 steps for higher temperatures.
 The results may be compared with values reconstructed using the
 `wl_hist` program from the simulation histograms.
-Below we show the heat capacity per atom from the above two WL runs (red),
-from the exact density of states of [Taylor (2003)](https://doi.org/10.1063/1.1523914) (black),
-and from the canonical ensemble calculations (blue error bars).
+Below we show the heat capacity per atom from the WL runs (shaded region, bounded by the two runs mentioned above),
+from the exact density of states of [Taylor (2003)](https://doi.org/10.1063/1.1523914) (line),
+and from the canonical ensemble calculations (points).
 
-![Wang-Landau test results](https://github.com/Allen-Tildesley/examples/blob/master/python_examples/wl.png)
+![Wang-Landau test results](https://github.com/Allen-Tildesley/examples/blob/master/python_examples/mc_chain_wl_sw.png)
 
 It is also straightforward to compare average energies and radii of gyration,
 but we do not do that here.
